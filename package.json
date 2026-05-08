@@ -1,0 +1,39 @@
+{
+  "name": "@prabin123/chat-ui-helpers",
+  "version": "1.0.5",
+  "description": "Chat utilities for parsing mentions, hashtags, links and emojis",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts"
+  },
+  "keywords": [
+    "chat",
+    "react",
+    "formatter",
+    "mentions",
+    "emoji"
+  ],
+  "author": "Prabin Shrestha",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.0"
+  }
+}
